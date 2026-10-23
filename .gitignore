@@ -1,0 +1,25 @@
+# Database files (do not include db files per problem statement)
+db/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Django
+*.log
+local_settings.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Zip files
+*.zip

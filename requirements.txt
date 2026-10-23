@@ -1,1 +1,4 @@
-#Add the project dependencies to this file
+# Project dependencies
+django==6.1.2
+asgiref==3.12.1
+sqlparse==0.6.0
